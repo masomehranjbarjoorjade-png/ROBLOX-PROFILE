@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090611">
+<title>ROBLOX PROFILE | TAHA</title>
+<style>
+:root{color-scheme:dark;--bg:#090611;--panel:#151020;--purple:#a855f7;--pink:#ec4899;--muted:#b9aecb}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(ellipse at 50% 0%,#42206b 0,transparent 42%),linear-gradient(145deg,#08050e,#10091d 55%,#090611);display:grid;place-items:center;padding:24px}
+.wrap{width:min(100%,760px)}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;color:#d9c8ef;font-size:13px;letter-spacing:1px}.logo{font-weight:900;color:#fff}.logo span{color:#c084fc}.card{position:relative;overflow:hidden;text-align:center;padding:42px 28px 34px;border:1px solid #a855f755;border-radius:28px;background:linear-gradient(155deg,#1d142bdf,#100b1beF);box-shadow:0 25px 90px #0009,0 0 45px #9333ea22}.card:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#9333ea22;filter:blur(55px);top:-170px;left:calc(50% - 140px)}.avatar{position:relative;margin:0 auto 20px;width:132px;height:132px;border-radius:36px;display:grid;place-items:center;font-size:65px;background:linear-gradient(135deg,#9333ea,#ec4899);border:4px solid #e9d5ff;box-shadow:0 0 35px #a855f799}.eyebrow{color:#d8b4fe;font-size:12px;letter-spacing:3px;font-weight:bold}.name{font-size:clamp(34px,8vw,52px);font-weight:1000;margin:8px 0 5px;text-shadow:0 0 25px #c084fc66}.sub{color:var(--muted);margin:0 0 25px}.username{direction:ltr;display:inline-flex;align-items:center;gap:12px;padding:13px 18px;border:1px solid #a855f766;border-radius:14px;background:#09061199;color:#f3e8ff;font-size:17px;font-weight:bold}.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 20px}.btn{border:0;border-radius:13px;padding:14px 22px;font-size:15px;font-weight:bold;text-decoration:none;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.primary{color:white;background:linear-gradient(100deg,#9333ea,#db2777);box-shadow:0 8px 25px #9333ea55}.secondary{color:#f3e8ff;background:#ffffff0b;border:1px solid #ffffff25}.hint{font-size:12px;color:#a99bb9;line-height:1.9;margin:18px auto 0;max-width:480px}.foot{text-align:center;color:#8f829f;font-size:11px;margin-top:18px}.toast{min-height:20px;color:#d8b4fe;font-size:12px;margin-top:8px}
+@media(max-width:480px){body{padding:14px}.card{padding:34px 18px 26px}.username{font-size:14px}.btn{width:100%}.top{font-size:11px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <header class="top"><div class="logo">ROBLOX <span>PROFILE</span></div><div>PLAYER CARD · 01</div></header>
+ <section class="card">
+  <div class="avatar" aria-label="آواتار نمایشی">🎮</div>
+  <div class="eyebrow">WELCOME TO MY PROFILE</div>
+  <h1 class="name">TAHA</h1>
+  <p class="sub">Roblox Player</p>
+  <div class="username"><span id="username">TahaMousavi56</span></div>
+  <div class="buttons">
+   <button class="btn primary" id="copyBtn" type="button">کپی نام کاربری</button>
+   <a class="btn secondary" href="https://www.roblox.com/search/users?keyword=TahaMousavi56" target="_blank" rel="noopener noreferrer">مشاهده در Roblox ↗</a>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <p class="hint">برای فرستادن درخواست دوستی، نام کاربری را در Roblox جست‌وجو کن و از داخل همان برنامه درخواست بفرست.</p>
+ </section>
+ <footer class="foot">این یک صفحهٔ شخصی و غیررسمی است و وابسته به Roblox نیست.</footer>
+</main>
+<script>
+const button=document.getElementById('copyBtn'),toast=document.getElementById('toast');
+button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('TahaMousavi56');toast.textContent='نام کاربری کپی شد!';}catch(e){toast.textContent='نام کاربری: TahaMousavi56';}});
+</script>
+</body>
+</html>
